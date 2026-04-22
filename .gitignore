@@ -1,0 +1,4 @@
+*.o
+cJSON.c
+cJSON.h
+

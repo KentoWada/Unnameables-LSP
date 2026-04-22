@@ -1,0 +1,27 @@
+{
+    "name": "unnameable-lsp",
+    "displayName": "Unnameable Language Support",
+    "description": "Syntax highlighting and language support for Unnameable (.unn)",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": ["Programming Languages"],
+    "contributes": {
+        "languages": [
+            {
+                "id": "unnameable",
+                "aliases": ["Unnameable", "unn"],
+                "extensions": [".unn"],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "unnameable",
+                "scopeName": "source.unn",
+                "path": "./grammar/unnameable.tmLanguage.json"
+            }
+        ]
+    }
+}

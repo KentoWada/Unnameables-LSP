@@ -1,0 +1,72 @@
+{
+  "name": "Unnameable",
+  "scopeName": "source.unn",
+  "fileTypes": ["unn"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#modifiers" },
+    { "include": "#literals" },
+    { "include": "#types" }
+  ],
+  "repository": {
+    "keywords": {
+      "match": "\\b(if|elif|typealias|import|link|else|while|for|return|break|continue|switch|case|default|func|seal|enum|record|component|trace)\\b",
+      "name": "keyword.control.unn"
+    },
+    "types": {
+      "match": "\\b(void|i8|u8|i16|u16|i32|u32|i64|u64|i128|u128|f32|f64|isize|usize|char8|char16|char32|string|bool)\\b",
+      "name": "storage.type.unn"
+    },
+    "modifiers": {
+      "match": "\\b(persist|mut|const|volatile|restrict|packed|align|union|bitfield|export|ref|ptr|addr|deref|arr|heap)\\b",
+      "name": "storage.modifier.unn"
+    },
+    "comments": {
+      "patterns": [
+        {
+          "match": "##[\\s\\S]*?##",
+          "name": "comment.block.unn"
+        },
+        {
+          "match": "#.*$",
+          "name": "comment.line.unn"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "match": "f\".*?\"",
+          "name": "string.quoted.double.unn"
+        },
+        {
+          "match": "\".*?\"",
+          "name": "string.quoted.double.unn"
+        }
+      ]
+    },
+
+    "literals": {
+      "patterns": [
+        {
+          "match": "\\b(true|false|null)\\b",
+          "name": "constant.language.unn"
+        },
+        {
+          "match": "\\b0x[0-9a-fA-F]+\\b",
+          "name": "constant.numeric.unn"
+        },
+        {
+          "match": "\\b0b[01]+\\b",
+          "name": "constant.numeric.unn"
+        },
+        {
+          "match": "\\b[0-9]+\\.?[0-9]*\\b",
+          "name": "constant.numeric.unn"
+        }
+      ]
+    }
+  }
+}
